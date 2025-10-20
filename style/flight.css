@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b5ddeb;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+
+  .container {
+    background: #f0f4f9;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgb(149, 150, 149);
+    width: 520px;
+    margin-top: 40px;
+  }
+
+  .steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 25px;
+  }
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 24px;
+    left: 6%;
+    width: 86%;
+    height: 4px;
+    background: #504f4f;
+  }
+  .step {
+    text-align: center;
+    z-index: 1;
+  }
+  .circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #52c0e7e8;
+    color: #504f4f;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 6px auto;
+    border: 3px solid #050904;
+  }
+  .step-label {
+    color: #0a6ebd;
+    font-weight: bold;
+  }
+
+  h2 {
+    text-align: center;
+    color: #0a6ebd;
+    margin-bottom: 15px;
+  }
+
+  .info {
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .flight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .flight-item {
+    background: #eef2f7;
+    border-radius: 8px;
+    padding: 12px 14px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.25s ease;
+  }
+  .flight-item:hover {
+    border-color: #0a6ebd;
+  }
+  .flight-item.selected {
+    background: #e4ecf9;
+    border-color: #0a6ebd;
+  }
+  .flight-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .flight-no {
+    font-weight: bold;
+    color: #295177;
+    font-size: 1rem;
+  }
+  
+  .no-flights {
+    text-align: center;
+    color: #453f3f;
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+
+  .select-btn {
+    background: #4395f3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    width: 100%;
+    margin-top: 20px;
+    display: none;
+  }
+  .select-btn:hover {
+    background: #2878d4;
+  }

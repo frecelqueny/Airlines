@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AirLines - Flight Selection</title>
+<link rel="stylesheet" href="style/flight.css" />
+</head>
+<body>
+<div class="container">
+  <div class="steps">
+    <div class="step active">
+      <div class="circle">2</div>
+      <div class="step-label">Flight Selection</div>
+    </div>
+  </div>
+
+  <h2>Available Flights</h2>
+  <div class="info" id="routeInfo"></div>
+  <div class="flight-list" id="flightList"></div>
+  <div class="no-flights" id="noFlightsMsg" style="display:none;">No flights available for the selected date.</div>
+  <button id="continueBtn" class="select-btn">Continue</button>
+</div>
+
+</body>
+<script src="js/flight.js"></script>
+</html>
